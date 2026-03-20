@@ -39,7 +39,7 @@
 		"eslint": "^8.57.0",
 		"typescript": "^5.4.5",
 		"esbuild": "^0.20.2",
-		"serve": "^14.2.1"
+		"serve": "^14.2.6"
 	},
 	"scripts": {
 		"vscode:prepublish": "npm run compile",
