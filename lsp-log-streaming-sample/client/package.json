@@ -21,7 +21,7 @@
 		"@types/ws": "8.5.4",
 		"@types/vscode": "1.74.0",
 		"@types/glob": "8.0.0",
-		"@vscode/test-electron": "2.2.2",
+		"@vscode/test-electron": "2.5.2",
 		"glob": "8.1.0"
 	}
 }
